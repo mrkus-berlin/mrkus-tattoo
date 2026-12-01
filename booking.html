@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Booking — mrkus tattoo</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Poppins:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="css/style.css?v=10">
+</head>
+<body>
+<nav class="nav">
+  <ul><li><a href="booking.html">Booking</a></li><li><a href="portfolio.html">Portfolio</a></li></ul>
+  <a class="logo" href="index.html" aria-label="mrkus tattoo — home"><span class="tiger"></span></a>
+  <ul><li><a href="shop.html">Shop</a></li><li><a data-ig href="#" target="_blank" rel="noopener">Instagram</a></li></ul>
+</nav>
+
+<main class="page">
+  <header class="page-head">
+    <h1><span class="stk">Book</span><span class="stk">a session</span></h1>
+    <p>Monday to Friday, book straight away. Weekends are by request — I'll confirm before it's locked in.</p>
+  </header>
+  <section class="booking">
+    <div class="cal">
+      <div class="cal-top">
+        <button class="cal-prev" aria-label="Previous month">&#8249;</button>
+        <h2></h2>
+        <button class="cal-next" aria-label="Next month">&#8250;</button>
+      </div>
+      <div class="cal-grid"></div>
+      <div class="legend"><span>Available</span><span class="l-we">Weekend — needs approval</span></div>
+    </div>
+    <div>
+      <div class="slots-wrap"></div>
+      <form class="form" hidden>
+        <h3>Your details</h3>
+        <div class="summary"></div>
+        <div class="row">
+          <label>Name<input name="name" required></label>
+          <label>Email<input name="email" type="email" required></label>
+        </div>
+        <div class="row">
+          <label>Placement<input name="placement" placeholder="e.g. left forearm"></label>
+          <label>Size<select name="size"><option>Small (palm)</option><option>Medium (hand-sized)</option><option>Large (half sleeve+)</option><option>Not sure</option></select></label>
+        </div>
+        <label>Your idea<textarea name="idea" required placeholder="Describe the tattoo. Link any reference images or flash from my Instagram."></textarea></label>
+        <button class="btn" type="submit">Book appointment</button>
+      </form>
+    </div>
+  </section>
+</main>
+<footer class="footer ">
+  <a href="impressum.html">Impressum</a><a href="datenschutz.html">Privacy</a><a data-ig href="#" target="_blank" rel="noopener">@mrkus_tattoo</a>
+</footer>
+<script src="js/config.js?v=10"></script>
+<script src="js/main.js?v=10"></script>
+</body>
+</html>
