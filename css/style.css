@@ -358,3 +358,6 @@ h1 .stk + .stk { transform: rotate(1.5deg); margin-left: .9em; }
 .legal .small { font-size: 13px; color: var(--muted); }
 .legal .page-head p a { color: var(--paper); font-family: var(--head); font-size: 20px; letter-spacing: 1px; }
 .todo { background: rgba(255,217,59,.18); outline: 1px dashed var(--yellow); color: var(--yellow); padding: 0 4px; }
+
+/* Home: title + button stay put while the reels swipe underneath */
+.hero-title { position: fixed; }
